@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Search-Engine</title>
+    <link rel="stylesheet" href="./style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style/Signin.css">
+</head>
+<body>
+   <header class="header">
+        <div class="header-right">
+            <a href="#" id="sign-in" class="sign-in">Sign In</a>
+            <div class="logo-icon">
+               <i class="fa-solid fa-user"></i>
+            </div>
+        </div>
+   </header>
+   
+
+   <main class="container">
+        <div class="content-area">
+            <div class="content-logo">
+               <i class="fa-solid fa-magnifying-glass"></i>
+                    <div class="child-content">
+                        <i class="fa-solid fa-compass"></i>
+                    </div>
+            </div>
+             <h1>SEEKER.IO</h1>
+        </div>
+
+        <form class="search-form" action="#" method="GET">
+            <div class="search-bar-container">
+               <div class="search-icon">
+                     <i class="fa-solid fa-magnifying-glass search-icon"></i>
+               </div>
+                <input type="text" class="search-input" id="search-input" placeholder="Search the world's products, and more...">
+                <button type="submit" class="search-btn">Search Seeker.io</button>
+                <i class="fa-solid fa-microphone mic-icon"></i>
+            </div>
+        </form>
+
+        <div>
+            <nav class="category-nav" id="category-filter">
+                <a href="#" id="all" class="category-link active">All</a>
+                <a href="#" id="fruit" class="category-link">Fruits</a>
+                <a href="#" id="veggie" class="category-link">Vegetables</a>
+                <a href="#" id="protein" class="category-link">Proteins</a>
+            </nav>
+            
+        </div>
+         <div id="item-container"></div>
+        
+    </div>
+   </main>
+   <footer class="footer">
+        <div class="footer-left">
+            <a href="#">About</a>
+            <a href="#">Advertising</a>
+            <a href="#">Business</a>
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Settings</a>
+        </div>
+        <div class="footer-right">
+            <a href="#">Sign in</a>
+        </div>
+   </footer>
+
+      <div class="modal">
+        <div class="modal-overlay">
+            <button id="modal-close">Close</button>
+            <div class="signin-div">
+                <form id="form">
+                    <h2 class="title">Create an account</h2>
+                    <label for="Email">Your Email </label>
+                    <input required type="Email" id="contact" placeholder="Email" name="contact">
+                    <label for="Password">Password</label>
+                    <input required type="password" id="password" placeholder="Password" name="password">
+                    <button type="submit" id="submit-btn" class="submit-btn">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+   
+</body>
+<script src="./js/script.js"></script>
+</html>
